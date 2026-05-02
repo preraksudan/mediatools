@@ -1,0 +1,36 @@
+# Go binary files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build files
+bin/
+dist/
+
+# Go test binary
+*.test
+
+# Coverage files
+coverage.out
+
+# Dependency directories
+vendor/
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Upload folders
+uploads/
+processed/
+
+# Logs
+*.log
